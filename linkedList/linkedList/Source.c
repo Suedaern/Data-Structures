@@ -41,16 +41,16 @@ struct Student* sortList(struct Student* list)
 
     struct Student* end, * p, * q, * temp, * r;
 
-    //end i nulldan baþlatýp en büyük elemaný en sona yerleþtirdikten sonra end'i son yani en büyük elemana atýyo
-    //  listenin sonuna geldikten sonra p ve q tekrar baþtan baþlayýp swap yapýyo. ikinci en büyük  sayýyý bulup sona ekledikten sonra end'i bir sola kaydýrýyo
-    //liste büyükten küçüge sýralanana kadar bu iþlemi tekrarlýyo.
+    //end i nulldan baÅŸlatÄ±p en bÃ¼yÃ¼k elemanÄ± en sona yerleÅŸtirdikten sonra end'i son yani en bÃ¼yÃ¼k elemana atÄ±yo
+    //  listenin sonuna geldikten sonra p ve q tekrar baÅŸtan baÅŸlayÄ±p swap yapÄ±yo. ikinci en bÃ¼yÃ¼k  sayÄ±yÄ± bulup sona ekledikten sonra end'i bir sola kaydÄ±rÄ±yo
+    //liste bÃ¼yÃ¼kten kÃ¼Ã§Ã¼ge sÄ±ralanana kadar bu iÅŸlemi tekrarlÄ±yo.
 
     for (end = NULL; end != list->next; end = p)
     {
         for (r = p = list; p->next != end; r = p, p = p->next)
         {
             q = p->next;
-            if (p->gender == 'F' && q->gender == 'F')  //cinsiyeti kadýn olanlarý bubble sort ile alfabetik bir þekilde sýralýyo
+            if (p->gender == 'F' && q->gender == 'F')  //cinsiyeti kadÄ±n olanlarÄ± bubble sort ile alfabetik bir ÅŸekilde sÄ±ralÄ±yo
             {
                 if (strcmp(p->name, q->name) > 0)
                 {
@@ -69,7 +69,7 @@ struct Student* sortList(struct Student* list)
                     q = temp;
                 }
             }
-            else if (p->gender == 'M' && q->gender == 'M') //cinsiyeti erkek olanlarý bubble sort ile ters alfabetik sýralýyo
+            else if (p->gender == 'M' && q->gender == 'M') //cinsiyeti erkek olanlarÄ± bubble sort ile ters alfabetik sÄ±ralÄ±yo
             {
                 if (strcmp(p->name, q->name) < 0)
                 {
@@ -88,7 +88,7 @@ struct Student* sortList(struct Student* list)
                     q = temp;
                 }
             }
-            else if (p->gender > q->gender) // 'M' ve 'F'nin ascii deðerlerine bakýp büyüklüklerini karþýlaþtýrýyo. 'M' daha büyük olduðu için önce kadýnlarý sonra erkekleri listeliyo.
+            else if (p->gender > q->gender) // 'M' ve 'F'nin ascii deÄŸerlerine bakÄ±p bÃ¼yÃ¼klÃ¼klerini karÅŸÄ±laÅŸtÄ±rÄ±yo. 'M' daha bÃ¼yÃ¼k olduÄŸu iÃ§in Ã¶nce kadÄ±nlarÄ± sonra erkekleri listeliyo.
             {
                 p->next = q->next;
                 q->next = p;

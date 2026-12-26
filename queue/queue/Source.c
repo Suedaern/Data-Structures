@@ -39,7 +39,7 @@ void deQueue() //pop
 	else if (front == rear)
 		front = rear = -1;
 	else
-		front = front + 1;//ilk giren ilk çıktığı için frontu bir geriye kaydırıyo
+		front = front + 1;//ilk giren ilk Ã§Ä±ktÄ±ÄŸÄ± iÃ§in frontu bir geriye kaydÄ±rÄ±yo
 }
 void print()
 {

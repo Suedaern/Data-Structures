@@ -40,7 +40,7 @@ void CurrentLevel(struct treeNode* root, int level)
 {
 	if (root == NULL) //agacin bos olma durumu 
 		return;
-	if (level == 1) //rootu yazýyo
+	if (level == 1) //rootu yazÄ±yo
 		printf("%d\t", root->data);
 
 	//leveli bir azaltip fonksiyonu en son rootu yazdirana kadar cagiriyo

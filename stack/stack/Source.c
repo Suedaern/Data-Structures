@@ -25,7 +25,7 @@ void push(int element)
 		printf("ERROR! STACK OVERFLOW\n");
 		return;
 	}
-	top = top + 1;  // array[++top]=element; tek satırda aynı işlemi yaptı
+	top = top + 1;  // array[++top]=element; tek satÄ±rda aynÄ± iÅŸlemi yaptÄ±
 	array[top] = element;
 	printf("%d added to stack\n", element);
 }
@@ -47,15 +47,15 @@ int Top()
 int isEmpty()
 {
 	if (top == -1)
-		return 1; //true dönüyo
+		return 1; //true dÃ¶nÃ¼yo
 	else
-		return 0; // false dönüyo
+		return 0; // false dÃ¶nÃ¼yo
 }
 void print()
 {
 	int i;
 	printf("Stack:");
-	for (i = 0; i <= top; i++) //eşitlik koymayınca en son elemanı yazmıyo.
+	for (i = 0; i <= top; i++) //eÅŸitlik koymayÄ±nca en son elemanÄ± yazmÄ±yo.
 	{
 		printf("%d\t", array[i]);
 	}
